@@ -1,0 +1,21 @@
+# Node
+node_modules/
+.next/
+.vercel/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Env files (asla commit etme!)
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
